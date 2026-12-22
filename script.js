@@ -1,6 +1,6 @@
 const form = document.querySelector("#converter-form");
 const fahrenheitInput = document.querySelector("#fahrenheit");
-const resultValue = document.querySelector("#result-value");
+const resultNumber = document.querySelector("#result-number");
 const resultMessage = document.querySelector("#result-message");
 
 form.addEventListener("submit", (event) => {
@@ -17,6 +17,6 @@ form.addEventListener("submit", (event) => {
     maximumFractionDigits: 2,
   }).format(celsius);
 
-  resultValue.innerHTML = `${formattedCelsius} <span>°C</span>`;
+  resultNumber.textContent = formattedCelsius;
   resultMessage.textContent = `${fahrenheit} °F converted to Celsius`;
 });
